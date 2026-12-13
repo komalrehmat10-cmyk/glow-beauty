@@ -1,0 +1,3 @@
+A simple and beautiful product selling website for beauty products.
+glow beauty is an online beauty store where users can explore beauty products,
+view product details, and shop easily... 
